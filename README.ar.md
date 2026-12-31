@@ -115,6 +115,6 @@ PowerShell داخل المحرر، والأمر `sadu` جاهز فيه. تفتح
 
 ## الرخصة
 
-© 2026 Rexar Systems. جميع الحقوق محفوظة. المكتبات المستخدمة ورخصها في [THIRD-PARTY.md](THIRD-PARTY.md).
+© 2026 Rexar Systems. جميع الحقوق محفوظة. المحرر مجاني، للتعلم أو العمل، ولا يجوز إعادة نشره أو بيعه ([الشروط](https://sadulang.com/terms)). المكتبات المستخدمة ورخصها في [THIRD-PARTY.md](THIRD-PARTY.md).
 
 </div>

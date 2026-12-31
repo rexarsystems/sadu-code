@@ -109,4 +109,4 @@ The [example/en](example/en) folder has five small programs. Open it with the Fo
 
 ## Licence
 
-© 2026 Rexar Systems. All rights reserved. The libraries it uses, and their licences, are in [THIRD-PARTY.md](THIRD-PARTY.md).
+© 2026 Rexar Systems. All rights reserved. The editor is free to use, for learning or for work. It may not be republished or sold ([terms](https://sadulang.com/en/terms)). The libraries it uses, and their licences, are in [THIRD-PARTY.md](THIRD-PARTY.md).
