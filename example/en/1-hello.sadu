@@ -1,0 +1,5 @@
+@sadu 0.2
+
+receive name text = ""
+
+print "Hello", name

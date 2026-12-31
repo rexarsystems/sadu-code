@@ -1,0 +1,7 @@
+@sadu 0.2
+
+# There is a mistake here. Press the button below.
+set price = 120
+set quantity = 3
+
+print "total:", price * quantty

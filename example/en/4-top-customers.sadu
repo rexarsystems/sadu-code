@@ -1,0 +1,11 @@
+@sadu 0.2
+
+# Reads the sales, adds up what each customer spent, and writes the top five.
+pipeline top_customers:
+  read "sales.csv" (customer text, city text, amount float)
+  filter amount > 0
+  group by customer limit 1000: spent = sum(amount), orders = count()
+  sort by spent descending limit 5
+  write "top-customers.csv"
+
+print "done"

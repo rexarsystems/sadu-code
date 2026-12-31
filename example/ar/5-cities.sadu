@@ -1,0 +1,10 @@
+@sadu 0.2
+
+# The same sales, by city. Press the button in the header to read it in Arabic.
+pipeline cities:
+  read "مبيعات.csv"‎ (المدينة‎ text, المبلغ‎ float)
+  group by المدينة‎ limit 100: total = sum(المبلغ‎), average = avg(المبلغ‎)
+  sort by total descending
+  write "cities.json"
+
+print "done"

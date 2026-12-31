@@ -1,0 +1,14 @@
+@sadu 0.2
+
+# Tax, for one price
+set price = 250
+set rate = 0.15
+set tax = price * rate
+
+if price > 200:
+  print "a large order"
+else:
+  print "a small order"
+
+print "tax:", tax
+print "total:", price + tax
