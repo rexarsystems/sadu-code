@@ -76,6 +76,9 @@ The whole project goes into one ZIP file. Data files and secrets are listed firs
 
 - Fully in Arabic or English.
 - Several windows, each returning to what was open in it.
+- When a new version is out, a bar tells you. One press downloads it, installs it and opens the editor again with your texts as they were.
+
+The editor goes online for one thing: asking GitHub about a new version. It sends nothing about you or your files, and you can turn it off in the settings. It takes no version without our signature.
 
 ## Shortcuts
 
