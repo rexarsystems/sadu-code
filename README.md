@@ -7,6 +7,20 @@
 
 Version 1.0, for Windows 10 and 11. It comes out with version 0.2 of the language. The Sadu engine is inside, so there is nothing else to install.
 
+## Install
+
+**With one command:** open PowerShell from the Start menu, paste this and press Enter.
+
+```powershell
+irm https://sadulang.com/code.ps1 | iex
+```
+
+It downloads the installer from this repository, checks that it arrived whole, installs it and opens the editor. You can [read the whole command](https://sadulang.com/code.ps1) before you run it.
+
+**Or with the installer:** download [Sadu-Code-Setup.exe](https://github.com/rexarsystems/sadu-code/releases/latest/download/Sadu-Code-Setup.exe) and run it. An "unknown publisher" message appears because the program is new and has no publisher certificate yet.
+
+It needs no administrator rights and is installed for your account only. To remove it: Settings, then Apps. Your settings, and texts you have not saved, stay.
+
 ## Both languages, side by side
 
 One button shows the same program in the other language next to it, and it follows as you type. You can save that copy to a file.
@@ -50,7 +64,7 @@ The whole project goes into one ZIP file. Data files and secrets are listed firs
 
 - Make, rename and move files and folders. Deleting sends them to the recycle bin.
 - Drag files inside the project, or into it from Windows. Moving and copying never replace an existing file.
-- The Sadu icon on Sadu files in Windows, opened by a double click, if you choose so in the settings.
+- The Sadu icon on Sadu files in Windows, opened by a double click. You can turn this off in the settings.
 
 **Running**
 
