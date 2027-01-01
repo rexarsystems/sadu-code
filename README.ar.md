@@ -3,7 +3,7 @@
 <p align="center"><img src="logo.svg" width="110" alt=""></p>
 <h1 align="center">Sadu Code</h1>
 <p align="center">محرر <a href="https://sadulang.com">لغة سدو البرمجية</a> لسطح المكتب، من Rexar Systems.<br>يكتب الكود العربي من اليمين إلى اليسار، والإنجليزي من اليسار إلى اليمين.</p>
-<p align="center"><a href="README.md">English</a></p>
+<p align="center"><a href="https://code.sadulang.com">code.sadulang.com</a> · <a href="README.md">English</a></p>
 
 <img src="pictures/main-ar.png" alt="برنامج عربي في المحرر، وتحته ناتجه وجدول أفضل الزبائن">
 

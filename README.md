@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.svg" width="110" alt=""></p>
 <h1 align="center">Sadu Code</h1>
 <p align="center">The desktop editor of the <a href="https://sadulang.com">Sadu programming language</a>, by Rexar Systems.<br>Arabic code runs right to left, English code left to right.</p>
-<p align="center"><a href="README.ar.md">العربية</a></p>
+<p align="center"><a href="https://code.sadulang.com/en">code.sadulang.com</a> · <a href="README.ar.md">العربية</a></p>
 
 ![A program in the editor, with its output and a table of the top customers below](pictures/main-en.png)
 
